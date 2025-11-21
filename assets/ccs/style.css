@@ -1,0 +1,48 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+    background-color: #F8F9FA;
+}
+
+.text-gray {
+    color: #707070;
+}
+
+.navbar-brand {
+    font-weight: 500;
+}
+
+.card-title {
+    font-weight: 300;
+}
+
+.card-text {
+    font-weight: 300;
+}
+
+.card-body .fw-medium {
+    font-weight: 500 !important;
+}
+
+.precio-tachado {
+    text-decoration: line-through;
+    font-weight: 300;
+}
+
+.form-control::placeholder {
+    color: #707070;
+    font-weight: 300;
+}
+
+footer .fw-medium {
+    font-weight: 500 !important;
+}
+
+.navbar-logo {
+    height: 30px;
+}
+
+.footer-logo {
+    height: 25px;
+    margin-bottom: 0.5rem;
+}
